@@ -70,3 +70,4 @@ https://www.npmjs.com/package/ngx-nestable
 - データはネストしたJSONで管理
 - ネストしたリストごとDrag and Drop可能
 - ネストを展開したり閉じたりできる
+- IE11で動作するか不明
