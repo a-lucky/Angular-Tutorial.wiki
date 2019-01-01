@@ -71,3 +71,12 @@ https://www.npmjs.com/package/ngx-nestable
 - ネストしたリストごとDrag and Drop可能
 - ネストを展開したり閉じたりできる
 - IE11で動作するか不明
+- eventへの対応が微妙
+
+## ngx-tree-dnd
+https://www.npmjs.com/package/ngx-tree-dnd
+- [Demo](https://ngx-tree-dnd.stackblitz.io/)
+- Nested方式
+- eventに対応
+- デザインが微妙
+- Drag and Drop操作に癖がある
