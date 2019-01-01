@@ -1,3 +1,21 @@
+# FlatとNested
+https://stackoverflow.com/questions/51056159/material-nested-tree-that-support-drag-and-drop-for-angular-5  
+https://docs.google.com/presentation/d/1BoJ-jq-O9zQHAps7LVciiiH9WI9dDqqv-LAlQ6iMh5o/edit#slide=id.g38348a6ff8_0_40  
+- Flat Tree
+    - Pros
+        - Simpler virtual scrolling
+        - Can handle lots of data
+
+    - Cons
+        - Needs flattener
+        - Harder to setup
+- Nested Tree
+    - Pros
+        - Easier to decorate
+        - Easier to setup
+    - Cons
+        - Virtual scrolling is harder
+
 # Angular.js
 ## angular-drag-and-drop-lists
 https://github.com/marceljuenemann/angular-drag-and-drop-lists
@@ -16,3 +34,9 @@ https://github.com/angular-ui-tree/angular-ui-tree
 - 
 
 # Angular
+## ng2-dnd-list
+https://github.com/fjsc/ng2-dnd-list
+- [Demo](https://fjsc.github.io/ng2-dnd-list/index.html#/simple-demo)
+- angular-drag-and-drop-listsをAngular v2に対応させたもの
+
+## 
