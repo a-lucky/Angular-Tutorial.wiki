@@ -39,4 +39,11 @@ https://github.com/fjsc/ng2-dnd-list
 - [Demo](https://fjsc.github.io/ng2-dnd-list/index.html#/simple-demo)
 - angular-drag-and-drop-listsをAngular v2に対応させたもの
 
-## 
+## angular-tree-component
+https://www.npmjs.com/package/@docsource/angular-tree-component
+- [Demo](https://angular2-tree.readme.io/docs)
+- Flat方式
+    - 子ノードは集合になっているようだが微妙
+- ネストを展開したり閉じたりできる
+- IE11対応を明示
+
