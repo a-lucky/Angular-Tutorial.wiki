@@ -51,6 +51,7 @@ https://www.npmjs.com/package/@docsource/angular-tree-component
 - Flat方式
     - 子ノードは集合になっているようだが微妙
 - ネストを展開したり閉じたりできる
+- 子ノードしかDrag and DropするDemogがない
 - IE11対応を明示
 
 ## ngx-drag-and-drop-lists
