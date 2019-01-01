@@ -47,3 +47,8 @@ https://www.npmjs.com/package/@docsource/angular-tree-component
 - ネストを展開したり閉じたりできる
 - IE11対応を明示
 
+## ngx-drag-and-drop-lists
+https://www.npmjs.com/package/ngx-drag-and-drop-lists
+- [Demo](https://ngx-drag-and-drop-lists.herokuapp.com/)
+- Nested方式
+- angular-drag-and-drop-lists にインスパイアされたと書かれている
