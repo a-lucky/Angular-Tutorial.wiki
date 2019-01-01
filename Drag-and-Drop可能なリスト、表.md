@@ -31,9 +31,15 @@ https://github.com/angular-ui-tree/angular-ui-tree
 - データはネストしたJSONで管理
 - ネストしたリストごとDrag and Drop可能
 - ネストを展開したり閉じたりできる
-- 
+- フィルタ機能もある
 
 # Angular
+## Angular Material
+https://material.angular.io/cdk/drag-drop/overview
+- ネストはできない
+    - [スライド](https://docs.google.com/presentation/d/1BoJ-jq-O9zQHAps7LVciiiH9WI9dDqqv-LAlQ6iMh5o/edit#slide=id.g38348a6ff8_0_40)を見るとできそうな感じではあるが
+
+
 ## ng2-dnd-list
 https://github.com/fjsc/ng2-dnd-list
 - [Demo](https://fjsc.github.io/ng2-dnd-list/index.html#/simple-demo)
