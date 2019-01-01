@@ -51,4 +51,15 @@ https://www.npmjs.com/package/@docsource/angular-tree-component
 https://www.npmjs.com/package/ngx-drag-and-drop-lists
 - [Demo](https://ngx-drag-and-drop-lists.herokuapp.com/)
 - Nested方式
-- angular-drag-and-drop-lists にインスパイアされたと書かれている
+- angular-drag-and-drop-listsとほぼ同じ
+
+
+## ngx-nestable
+https://www.npmjs.com/package/ngx-nestable
+- [Demo](https://cybercomet.github.io/ngx-nestable/)
+- Nested方式
+- jQueryのプラグイン NestableをAngular化した
+- Angular UI Treeに現状一番近い
+- データはネストしたJSONで管理
+- ネストしたリストごとDrag and Drop可能
+- ネストを展開したり閉じたりできる
